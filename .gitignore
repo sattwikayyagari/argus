@@ -2,3 +2,10 @@ __pycache__/
 .venv/
 .env
 node_modules/
+
+# Planning docs — local only, not part of submission
+BRIEFS.md
+DECISIONS.md
+JOURNAL.md
+PLAN.md
+
